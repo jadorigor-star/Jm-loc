@@ -1,6 +1,6 @@
 # Collecte
 
-Exécuté le 2026-11-29T21:38:07.189Z
+Exécuté le 2026-11-30T03:14:29.221Z
 
 - Argecil: 8 annonce(s), 0 retirée(s)
 - COMPTOIR IMMOBILIER SA: 26 annonce(s), 0 retirée(s)
@@ -9,7 +9,7 @@ Exécuté le 2026-11-29T21:38:07.189Z
 - NAEF IMMOBILIER Genève SA: 69 annonce(s), 0 retirée(s)
 - Progrimm: 4 annonce(s), 0 retirée(s)
 - ROSSET & Cie SA: 1 annonce(s), 0 retirée(s)
-- Regimo Geneve: 5 annonce(s), 2 retirée(s)
+- Regimo Geneve: 5 annonce(s), 1 retirée(s)
 - Regisseurs du Leman: 3 annonce(s), 0 retirée(s)
 - RÉGIE FONCIÈRE SA: 0 annonce(s), 0 retirée(s)
-- SPG: 9 annonce(s), 5 retirée(s)
+- SPG: 9 annonce(s), 7 retirée(s)
