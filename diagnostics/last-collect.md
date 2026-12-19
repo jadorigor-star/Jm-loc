@@ -1,6 +1,6 @@
 # Collecte
 
-Exécuté le 2026-12-19T11:52:39.868Z
+Exécuté le 2026-12-19T16:43:30.165Z
 
 - Argecil: 4 annonce(s), 0 retirée(s)
 - COMPTOIR IMMOBILIER SA: 19 annonce(s), 0 retirée(s)
@@ -12,4 +12,4 @@ Exécuté le 2026-12-19T11:52:39.868Z
 - Regimo Geneve: 5 annonce(s), 3 retirée(s)
 - Regisseurs du Leman: 0 annonce(s), 0 retirée(s)
 - RÉGIE FONCIÈRE SA: 0 annonce(s), 0 retirée(s)
-- SPG: 6 annonce(s), 6 retirée(s)
+- SPG: 8 annonce(s), 6 retirée(s)
