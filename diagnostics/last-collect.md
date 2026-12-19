@@ -1,24 +1,15 @@
 # Collecte
 
-Exécuté le 2026-12-19T06:03:33.277Z
+Exécuté le 2026-12-19T11:52:39.868Z
 
-- Argecil: 0 annonce(s), 0 retirée(s) — ERREUR: fetch failed
-- COMPTOIR IMMOBILIER SA: 0 annonce(s), 0 retirée(s) — ERREUR: page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://comptoir-immo.ch/location/appartement/Gen%C3%A8ve/?page=3", waiting until "domcontentloaded"
-
+- Argecil: 4 annonce(s), 0 retirée(s)
+- COMPTOIR IMMOBILIER SA: 19 annonce(s), 0 retirée(s)
 - Immostreet - Canton Genève (location): 0 annonce(s), 0 retirée(s)
-- LES RÉGISSEURS ASSOCIÉS SA: 0 annonce(s), 0 retirée(s) — ERREUR: page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.regisseurs.ch/louer/page/3/", waiting until "domcontentloaded"
-
+- LES RÉGISSEURS ASSOCIÉS SA: 6 annonce(s), 0 retirée(s)
 - NAEF IMMOBILIER Genève SA: 65 annonce(s), 0 retirée(s)
-- Progrimm: 0 annonce(s), 0 retirée(s) — ERREUR: fetch failed
+- Progrimm: 2 annonce(s), 0 retirée(s)
 - ROSSET & Cie SA: 0 annonce(s), 0 retirée(s)
-- Regimo Geneve: 5 annonce(s), 5 retirée(s)
+- Regimo Geneve: 5 annonce(s), 3 retirée(s)
 - Regisseurs du Leman: 0 annonce(s), 0 retirée(s)
-- RÉGIE FONCIÈRE SA: 0 annonce(s), 0 retirée(s) — ERREUR: page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://regiefonciere.ch/fr/locataires-location", waiting until "domcontentloaded"
-
-- SPG: 0 annonce(s), 0 retirée(s) — ERREUR: fetch failed
+- RÉGIE FONCIÈRE SA: 0 annonce(s), 0 retirée(s)
+- SPG: 6 annonce(s), 6 retirée(s)
