@@ -1,6 +1,6 @@
 # Collecte
 
-Exécuté le 2026-12-19T23:48:08.027Z
+Exécuté le 2026-12-20T04:06:52.141Z
 
 - Argecil: 4 annonce(s), 0 retirée(s)
 - COMPTOIR IMMOBILIER SA: 19 annonce(s), 0 retirée(s)
