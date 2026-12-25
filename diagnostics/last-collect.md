@@ -1,8 +1,8 @@
 # Collecte
 
-Exécuté le 2026-12-25T00:00:46.503Z
+Exécuté le 2026-12-25T05:45:31.040Z
 
-- Argecil: 4 annonce(s), 0 retirée(s)
+- Argecil: 0 annonce(s), 0 retirée(s) — ERREUR: fetch failed
 - COMPTOIR IMMOBILIER SA: 20 annonce(s), 0 retirée(s)
 - Immostreet - Canton Genève (location): 0 annonce(s), 0 retirée(s)
 - LES RÉGISSEURS ASSOCIÉS SA: 7 annonce(s), 0 retirée(s)
@@ -12,4 +12,4 @@ Exécuté le 2026-12-25T00:00:46.503Z
 - Regimo Geneve: 5 annonce(s), 0 retirée(s)
 - Regisseurs du Leman: 0 annonce(s), 0 retirée(s)
 - RÉGIE FONCIÈRE SA: 0 annonce(s), 0 retirée(s)
-- SPG: 6 annonce(s), 6 retirée(s)
+- SPG: 8 annonce(s), 2 retirée(s)
